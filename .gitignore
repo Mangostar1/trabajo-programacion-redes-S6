@@ -1,0 +1,4 @@
+.env
+*.log
+respaldos_running_config/*.cfg
+__pycache__/
